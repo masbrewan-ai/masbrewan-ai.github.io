@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dauz Portfolio</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    body{background:#0d0d0d;color:#fff;line-height:1.6}
+    header{padding:20px 50px;display:flex;justify-content:space-between;align-items:center;background:#111}
+    header h1{color:#00e5ff}
+    nav a{color:#fff;text-decoration:none;margin:0 12px}
+    .hero{text-align:center;padding:80px 20px}
+    .hero img{width:140px;height:140px;border-radius:50%;border:4px solid #00e5ff}
+    .hero h2{font-size:2.5rem;margin:20px 0}
+    .hero p{max-width:600px;margin:auto;color:#bbb}
+    .btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#00e5ff;color:#000;border-radius:8px;text-decoration:none;font-weight:bold}
+    section{padding:60px 20px;max-width:1000px;margin:auto}
+    h3{font-size:2rem;margin-bottom:20px;color:#00e5ff}
+    .skills div{margin:12px 0}
+    .bar{background:#222;border-radius:10px;overflow:hidden}
+    .bar span{display:block;height:12px;background:#00e5ff}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .card{background:#111;padding:20px;border-radius:12px}
+    footer{text-align:center;padding:20px;background:#111;color:#777}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>DauzXIT</h1>
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Skill</a>
+    <a href="#projects">Project</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="https://via.placeholder.com/140" alt="Profile">
+  <h2>Halo, Saya DauzXIT</h2>
+  <p>Membuat website modern, simple, dan keren untuk personal branding maupun bisnis online.</p>
+  <a class="btn" href="https://wa.me/629779806238759">Hubungi Saya</a>
+</section>
+
+<section id="about">
+  <h3>Tentang Saya</h3>
+  <p>Saya fokus pada pembuatan website portfolio, toko online, dan landing page modern dengan desain elegan.</p>
+</section>
+
+<section id="skills">
+  <h3>Skill</h3>
+  <div class="skills">
+    <div>HTML<div class="bar"><span style="width:90%"></span></div></div>
+    <div>CSS<div class="bar"><span style="width:85%"></span></div></div>
+    <div>JavaScript<div class="bar"><span style="width:75%"></span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h3>Project</h3>
+  <div class="projects">
+    <div class="card">Website Portfolio</div>
+    <div class="card">Landing Page</div>
+    <div class="card">Online Store</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Kontak</h3>
+  <p>WhatsApp: 9779806238759</p>
+</section>
+
+<footer>
+  <p>© 2026 DauzXIT. All Rights Reserved.</p>
+</footer>
+
+</body>
+  </html>
